@@ -1,0 +1,7 @@
+{
+  "name": "NeuroTitan",
+  "description": "A cyberpunk-themed brain gym featuring 8 cognitive protocols used by visionaries and special forces.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
